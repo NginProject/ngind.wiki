@@ -13,7 +13,7 @@ See the [JavaScript API](./JavaScript-API) for more.
 
 Default JSON-RPC endpoints:
 
-http://localhost:39573 
+http://localhost:52521 
 
 ### Go
 
@@ -139,7 +139,7 @@ The following options are possible for the defaultBlock parameter:
 * [ngin_getWork](#ngin_getwork)
 * [ngin_submitWork](#ngin_submitwork)
 * [ngin_submitHashrate](#ngin_submithashrate)
-* [gngin_getAddressTransactions](#gngin_getAddressTransactions)
+* [ngin_getAddressTransactions](#gngin_getAddressTransactions)
 * [db_putString](#db_putstring)
 * [db_getString](#db_getstring)
 * [db_putHex](#db_puthex)
