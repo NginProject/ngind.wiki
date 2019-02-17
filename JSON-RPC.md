@@ -139,11 +139,11 @@ The following options are possible for the defaultBlock parameter:
 * [ngin_getWork](#ngin_getwork)
 * [ngin_submitWork](#ngin_submitwork)
 * [ngin_submitHashrate](#ngin_submithashrate)
-* [ngin_getAddressTransactions](#gngin_getAddressTransactions)
+* [ngind_getAddressTransactions](#ngind_getAddressTransactions)
 * [db_putString](#db_putstring)
 * [db_getString](#db_getstring)
 * [db_putHex](#db_puthex)
-* [db_getHex](#db_ngindex)
+* [db_getHex](#db_gethex)
 * [debug_accountExist](#debug_accountexist)
 * [shh_post](#shh_post)
 * [shh_version](#shh_version)
@@ -1886,11 +1886,11 @@ curl -X POST --data '{"jsonrpc":"2.0", "method":"ngin_submitHashrate", "params":
 
 ***
 
-#### gngin_getAddressTransactions
+#### ngind_getAddressTransactions
 
 Returns transactions for an address.
 
-Usage requires address-transaction indexes using `ngind --atxi` to enable and create indexes during chain sync/import, optionally  using `ngind atxi-build` to index pre-existing chain data.
+Usage requires address-transaction indexes using `ngind --atxi` to enable and create indexes during chain sync/import, optionally using `ngind atxi-build` to index pre-existing chain data.
 
 
 ##### Parameters
